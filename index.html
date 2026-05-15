@@ -82,31 +82,31 @@
 
   <div class="services-grid">
     <div class="service-card">
-      <div class="service-line"></div>
+      <div class="mini-line"></div>
       <h3>Consultas Médicas</h3>
       <p>Clínico geral, ginecologia, pediatria, neurologia, urologia e obstetrícia.</p>
     </div>
 
     <div class="service-card">
-      <div class="service-line"></div>
+      <div class="mini-line"></div>
       <h3>Exames de Rotina</h3>
       <p>Hemograma, glicemia, colesterol, triglicerídeos e exames laboratoriais.</p>
     </div>
 
     <div class="service-card">
-      <div class="service-line"></div>
+      <div class="mini-line"></div>
       <h3>Exames Especializados</h3>
       <p>Uma linha completa de exames para diagnósticos mais precisos e seguros.</p>
     </div>
 
     <div class="service-card">
-      <div class="service-line"></div>
+      <div class="mini-line"></div>
       <h3>Imagem</h3>
       <p>Raio-X, mamografia, ultrassom e exames de imagem com praticidade.</p>
     </div>
 
     <div class="service-card">
-      <div class="service-line"></div>
+      <div class="mini-line"></div>
       <h3>Sexagem Fetal</h3>
       <p>Exame especializado para descobrir o sexo do bebê com segurança.</p>
     </div>
@@ -179,7 +179,26 @@
 
   <form onsubmit="enviarWhatsApp(event)">
     <input type="text" id="nome" placeholder="Seu nome" required>
-    <input type="text" id="servico" placeholder="Consulta ou exame desejado" required>
+
+    <select id="servico" required>
+      <option value="" selected disabled>Selecione a consulta ou exame</option>
+      <option>Clínico Geral</option>
+      <option>Oftalmologista</option>
+      <option>Ginecologista</option>
+      <option>Pediatria</option>
+      <option>Neurologia</option>
+      <option>Urologia</option>
+      <option>Obstetrícia</option>
+      <option>Hemograma</option>
+      <option>Glicemia</option>
+      <option>Colesterol</option>
+      <option>Triglicerídeos</option>
+      <option>Ultrassom</option>
+      <option>Mamografia</option>
+      <option>Raio-X</option>
+      <option>Outro</option>
+    </select>
+
     <input type="text" id="horario" placeholder="Melhor horário">
     <button type="submit">Agendar pelo WhatsApp</button>
   </form>
