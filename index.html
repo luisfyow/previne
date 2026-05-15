@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Previne Clínica e Laboratório</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <p>R. Benedito Lino do Carmo, 1219 - Congós, Macapá - AP</p>
+  <p>Segunda a sexta: 7h às 17h | Sábado: 7h às 11h</p>
+</header>
+
+<nav class="navbar">
+  <div class="logo">
+    <span>✦</span>
+    <div>
+      <h2>Previne</h2>
+      <p>Clínica e Laboratório</p>
+    </div>
+  </div>
+
+  <div class="links">
+    <a href="#inicio">Início</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </div>
+</nav>
+
+<section id="inicio" class="hero">
+  <div class="hero-text">
+    <span class="tag">Previne Clínica e Laboratório</span>
+
+    <h1>Cuidado completo para você e sua família.</h1>
+
+    <p>
+      Excelência em consultas médicas e exames laboratoriais,
+      com atendimento humanizado, precisão e compromisso com sua saúde.
+    </p>
+
+    <a href="#servicos" class="btn secondary">Conhecer serviços</a>
+  </div>
+
+  <div class="hero-card">
+    <div class="circle">
+      <img src="logo-previne.png" alt="Logo Previne">
+    </div>
+
+    <h3>Saúde, cuidado e confiança.</h3>
+    <p>Consultas, exames e check-ups em um só lugar.</p>
+  </div>
+</section>
+
+<section class="features">
+  <div>
+    <span>Precisão</span>
+    <h3>Resultados confiáveis</h3>
+    <p>Processos seguros e tecnologia moderna para maior precisão em cada exame.</p>
+  </div>
+
+  <div>
+    <span>Cuidado</span>
+    <h3>Atendimento humanizado</h3>
+    <p>Acolhimento, atenção e respeito em cada etapa do atendimento.</p>
+  </div>
+
+  <div>
+    <span>Eficiência</span>
+    <h3>Agilidade no atendimento</h3>
+    <p>Mais praticidade para consultas, exames e acompanhamento dos resultados.</p>
+  </div>
+</section>
+
+<section id="servicos" class="section">
+  <div class="section-title">
+    <span class="tag">Nossos serviços</span>
+    <h2>Tudo o que você precisa em um só lugar</h2>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-line"></div>
+      <h3>Consultas Médicas</h3>
+      <p>Clínico geral, ginecologia, pediatria, neurologia, urologia e obstetrícia.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-line"></div>
+      <h3>Exames de Rotina</h3>
+      <p>Hemograma, glicemia, colesterol, triglicerídeos e exames laboratoriais.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-line"></div>
+      <h3>Exames Especializados</h3>
+      <p>Uma linha completa de exames para diagnósticos mais precisos e seguros.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-line"></div>
+      <h3>Imagem</h3>
+      <p>Raio-X, mamografia, ultrassom e exames de imagem com praticidade.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-line"></div>
+      <h3>Sexagem Fetal</h3>
+      <p>Exame especializado para descobrir o sexo do bebê com segurança.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="mini-line"></div>
+      <h3>Coleta Domiciliar</h3>
+      <p>Mais conforto e comodidade para você e sua família.</p>
+    </div>
+  </div>
+</section>
+
+<section class="numbers">
+  <div>
+    <h2>+12 mil</h2>
+    <p>Pacientes atendidos</p>
+  </div>
+
+  <div>
+    <h2>15+</h2>
+    <p>Anos de experiência</p>
+  </div>
+
+  <div>
+    <h2>98%</h2>
+    <p>Satisfação dos pacientes</p>
+  </div>
+</section>
+
+<section id="sobre" class="sobre">
+  <div class="sobre-text">
+    <span class="tag">Sobre nós</span>
+    <h2>Compromisso com a sua saúde.</h2>
+
+    <p>
+      A Previne Clínica e Laboratório nasceu com o propósito de oferecer
+      um atendimento de excelência, unindo tecnologia, profissionais qualificados
+      e cuidado humanizado.
+    </p>
+
+    <div class="about-points">
+      <div class="about-item">
+        <span></span>
+        <p>Profissionais especializados</p>
+      </div>
+
+      <div class="about-item">
+        <span></span>
+        <p>Tecnologia moderna e precisão</p>
+      </div>
+
+      <div class="about-item">
+        <span></span>
+        <p>Atendimento acolhedor e humanizado</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sobre-box">
+    <h3>Excelência que você sente, saúde que você vê.</h3>
+  </div>
+</section>
+
+<section id="contato" class="contato">
+  <div>
+    <span class="tag">Agendamento</span>
+    <h2>Fale com a Previne</h2>
+    <p>Entre em contato pelo WhatsApp para agendar consultas, exames ou tirar dúvidas.</p>
+  </div>
+
+  <form onsubmit="enviarWhatsApp(event)">
+    <input type="text" id="nome" placeholder="Seu nome" required>
+    <input type="text" id="servico" placeholder="Consulta ou exame desejado" required>
+    <input type="text" id="horario" placeholder="Melhor horário">
+    <button type="submit">Agendar pelo WhatsApp</button>
+  </form>
+</section>
+
+<footer>
+  <div class="logo">
+    <span>✦</span>
+    <div>
+      <h2>Previne</h2>
+      <p>Clínica e Laboratório</p>
+    </div>
+  </div>
+
+  <p>© 2026 Previne Clínica e Laboratório. Todos os direitos reservados.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5596991234567" target="_blank">💬</a>
+
+<script src="script.js"></script>
+</body>
+</html>
